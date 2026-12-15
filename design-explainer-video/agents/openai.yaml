@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计讲解视频"
+  short_description: "从原创案例和高保真界面素材，到分镜、配音配乐与连续动效"
+  default_prompt: "用 $design-explainer-video 根据我的描述选一个合适的教学案例，先生成高保真界面素材。"
